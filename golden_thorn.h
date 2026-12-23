@@ -1,0 +1,12 @@
+#ifndef GOLDEN_THORN_H
+#define GOLDEN_THORN_H
+
+#include <string>
+#include <vector>
+
+void find_max_subarray_kadane();
+void compute_percentile_rank();
+void rotate_word_left();
+void count_sudoku_empty_cells();
+
+#endif
