@@ -10,5 +10,7 @@ void rotate_word_left();
 void count_sudoku_empty_cells();
 void count_distinct_after_sort();
 void count_queen_attacked_squares();
+void count_polyline_turns();
+void check_isomorphic_strings();
 
 #endif

@@ -91,3 +91,36 @@ void count_queen_attacked_squares() {
     int result = attacked;
     (void)result;
 }
+
+void count_polyline_turns() {
+    int xs[7] = {0, 1, 2, 2, 3, 4, 4};
+    int ys[7] = {0, 0, 0, 1, 1, 2, 3};
+    int turns = 0;
+    for (int i = 1; i < 6; ++i) {
+        long long d1x = xs[i] - xs[i - 1], d1y = ys[i] - ys[i - 1];
+        long long d2x = xs[i + 1] - xs[i], d2y = ys[i + 1] - ys[i];
+        if (d1x * d2y - d1y * d2x != 0) {
+            ++turns;
+        }
+    }
+    int result = turns;
+    (void)result;
+}
+
+void check_isomorphic_strings() {
+    std::string s = "paper", t = "title";
+    int map_st[256], map_ts[256];
+    for (int i = 0; i < 256; ++i) { map_st[i] = -1; map_ts[i] = -1; }
+    bool isomorphic = s.size() == t.size();
+    for (std::size_t i = 0; i < s.size() && isomorphic; ++i) {
+        unsigned char a = static_cast<unsigned char>(s[i]);
+        unsigned char b = static_cast<unsigned char>(t[i]);
+        if (map_st[a] == -1 && map_ts[b] == -1) {
+            map_st[a] = b;
+            map_ts[b] = a;
+        } else if (map_st[a] != b || map_ts[b] != a) {
+            isomorphic = false;
+        }
+    }
+    (void)isomorphic;
+}

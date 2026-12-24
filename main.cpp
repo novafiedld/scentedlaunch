@@ -11,6 +11,8 @@ static void run_ops() {
     count_sudoku_empty_cells();
     count_distinct_after_sort();
     count_queen_attacked_squares();
+    count_polyline_turns();
+    check_isomorphic_strings();
 }
 
 int main() {
