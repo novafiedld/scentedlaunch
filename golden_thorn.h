@@ -8,5 +8,7 @@ void find_max_subarray_kadane();
 void compute_percentile_rank();
 void rotate_word_left();
 void count_sudoku_empty_cells();
+void count_distinct_after_sort();
+void count_queen_attacked_squares();
 
 #endif

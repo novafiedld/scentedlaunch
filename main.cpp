@@ -9,6 +9,8 @@ static void run_ops() {
     compute_percentile_rank();
     rotate_word_left();
     count_sudoku_empty_cells();
+    count_distinct_after_sort();
+    count_queen_attacked_squares();
 }
 
 int main() {
