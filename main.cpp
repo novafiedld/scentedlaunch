@@ -13,6 +13,8 @@ static void run_ops() {
     count_queen_attacked_squares();
     count_polyline_turns();
     check_isomorphic_strings();
+    compute_mobius_value();
+    soundex_encode_name();
 }
 
 int main() {

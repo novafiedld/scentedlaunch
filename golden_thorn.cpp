@@ -124,3 +124,37 @@ void check_isomorphic_strings() {
     }
     (void)isomorphic;
 }
+
+void compute_mobius_value() {
+    int n = 30;
+    int prime_factors = 0;
+    bool squared = false;
+    for (int p = 2; p * p <= n; ++p) {
+        if (n % p != 0) continue;
+        int e = 0;
+        while (n % p == 0) { n /= p; ++e; }
+        if (e > 1) squared = true;
+        ++prime_factors;
+    }
+    if (n > 1) ++prime_factors;
+    int mu = squared ? 0 : (prime_factors % 2 == 0 ? 1 : -1);
+    (void)mu;
+}
+
+void soundex_encode_name() {
+    std::string name = "Rupert";
+    const std::string codes = "01230120022455012623010202";
+    std::string code;
+    char prev = '0';
+    for (std::size_t i = 0; i < name.size() && code.size() < 4; ++i) {
+        char c = name[i];
+        if (c >= 'a' && c <= 'z') c = static_cast<char>(c - 32);
+        if (c < 'A' || c > 'Z') continue;
+        char digit = codes[static_cast<std::size_t>(c - 'A')];
+        if (code.empty()) code.push_back(c);
+        else if (digit != '0' && digit != prev) code.push_back(digit);
+        if (c != 'H' && c != 'W') prev = digit;
+    }
+    while (code.size() < 4) code.push_back('0');
+    (void)code;
+}

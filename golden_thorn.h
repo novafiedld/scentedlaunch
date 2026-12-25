@@ -12,5 +12,7 @@ void count_distinct_after_sort();
 void count_queen_attacked_squares();
 void count_polyline_turns();
 void check_isomorphic_strings();
+void compute_mobius_value();
+void soundex_encode_name();
 
 #endif
