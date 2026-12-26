@@ -15,6 +15,8 @@ static void run_ops() {
     check_isomorphic_strings();
     compute_mobius_value();
     soundex_encode_name();
+    count_lattice_points_on_segment();
+    merge_sorted_arrays();
 }
 
 int main() {

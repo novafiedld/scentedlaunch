@@ -14,5 +14,7 @@ void count_polyline_turns();
 void check_isomorphic_strings();
 void compute_mobius_value();
 void soundex_encode_name();
+void count_lattice_points_on_segment();
+void merge_sorted_arrays();
 
 #endif

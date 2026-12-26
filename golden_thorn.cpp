@@ -158,3 +158,32 @@ void soundex_encode_name() {
     while (code.size() < 4) code.push_back('0');
     (void)code;
 }
+
+void count_lattice_points_on_segment() {
+    long long x1 = 2, y1 = 3, x2 = 14, y2 = 11;
+    long long dx = x2 - x1, dy = y2 - y1;
+    if (dx < 0) dx = -dx;
+    if (dy < 0) dy = -dy;
+    while (dy != 0) {
+        long long remainder = dx % dy;
+        dx = dy;
+        dy = remainder;
+    }
+    long long result = dx + 1;
+    (void)result;
+}
+
+void merge_sorted_arrays() {
+    std::vector<int> left = {1, 4, 6, 9};
+    std::vector<int> right = {2, 3, 7, 8, 10};
+    std::vector<int> merged;
+    std::size_t i = 0, j = 0;
+    while (i < left.size() && j < right.size()) {
+        if (left[i] <= right[j]) merged.push_back(left[i++]);
+        else merged.push_back(right[j++]);
+    }
+    while (i < left.size()) merged.push_back(left[i++]);
+    while (j < right.size()) merged.push_back(right[j++]);
+    std::size_t total = merged.size();
+    (void)total;
+}
